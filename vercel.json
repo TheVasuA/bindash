@@ -4,7 +4,9 @@
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
   "installCommand": "npm install",
-  "regions": ["sin1"],
+  "regions": [
+    "sin1"
+  ],
   "env": {
     "BINANCE_API_KEY": "LB04kymujLd19ybmXonECkF7a4SWDXh5XIh1Vd7rlOl3NxHFfeQhSTjR7XxI7o2R",
     "BINANCE_API_SECRET": "Rx54VAUHqDf72lkpzRpuoGcsnpNFrM58aWAk3q7qwuiUa5LyQPMkmSU6y48ej0Zy",

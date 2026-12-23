@@ -45,7 +45,7 @@ export default function Navbar({ onRefresh, loading, progressData }) {
   const pathname = usePathname();
 
   const navItems = [
-    { href: '/', label: 'Futures' },
+    { href: '/', label: 'Home' },
     { href: '/spot', label: 'Spot' },
     { href: '/compound', label: '🎯 Goal' },
     { href: '/trades', label: '📊 History' },
